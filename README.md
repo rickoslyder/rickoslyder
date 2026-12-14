@@ -21,4 +21,4 @@ guarded handoffs—and write about reliable systems and motorsport from the gran
 **Find me:** [richardbankole.com](https://richardbankole.com) ·
 [X](https://x.com/richardbankole) ·
 [LinkedIn](https://www.linkedin.com/in/richard-bankole) ·
-rickoslyder@gmail.com
+richard@richardbankole.com
